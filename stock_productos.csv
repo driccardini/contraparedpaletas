@@ -1,0 +1,49 @@
+producto,categoria,talle,stock
+REAL,Palas,Único,1
+REMERA DE ALGODON,Indumentaria,S,1
+REMERA DE ALGODON,Indumentaria,M,1
+REMERA DE ALGODON,Indumentaria,L,1
+REMERA DE ALGODON,Indumentaria,XL,1
+REMERA DE ALGODON,Indumentaria,XXL,1
+REMERA DE ALGODON,Indumentaria,XXXL,1
+REMERA DE ALGODON,Indumentaria,XXXXL,1
+REMERA DE JUEGO,Indumentaria,S,1
+REMERA DE JUEGO,Indumentaria,M,1
+REMERA DE JUEGO,Indumentaria,L,1
+REMERA DE JUEGO,Indumentaria,XL,1
+REMERA DE JUEGO,Indumentaria,XXL,1
+REMERA DE JUEGO,Indumentaria,XXXL,1
+REMERA DE JUEGO,Indumentaria,XXXXL,1
+BUZO NEGRO,Indumentaria,S,1
+BUZO NEGRO,Indumentaria,M,1
+BUZO NEGRO,Indumentaria,L,1
+BUZO NEGRO,Indumentaria,XL,1
+BUZO NEGRO,Indumentaria,XXL,1
+BUZO NEGRO,Indumentaria,XXXL,1
+BUZO NEGRO,Indumentaria,XXXXL,1
+CAMPERA IMPERMEABLE,Indumentaria,S,1
+CAMPERA IMPERMEABLE,Indumentaria,M,1
+CAMPERA IMPERMEABLE,Indumentaria,L,1
+CAMPERA IMPERMEABLE,Indumentaria,XL,1
+CAMPERA IMPERMEABLE,Indumentaria,XXL,1
+CAMPERA IMPERMEABLE,Indumentaria,XXXL,1
+CAMPERA IMPERMEABLE,Indumentaria,XXXXL,1
+SHORTS HOMBRE,Indumentaria,S,1
+SHORTS HOMBRE,Indumentaria,M,1
+SHORTS HOMBRE,Indumentaria,L,1
+SHORTS HOMBRE,Indumentaria,XL,1
+SHORTS HOMBRE,Indumentaria,XXL,1
+PANTALON NEGRO HOMBRE,Indumentaria,S,1
+PANTALON NEGRO HOMBRE,Indumentaria,M,1
+PANTALON NEGRO HOMBRE,Indumentaria,L,1
+PANTALON NEGRO HOMBRE,Indumentaria,XL,1
+PANTALON NEGRO HOMBRE,Indumentaria,XXL,1
+PREMIUM,Bolsos,Único,1
+ESENCIAL,Bolsos,Único,1
+ARGENTINA,Bolsos,Único,1
+TOALLA,Accesorios,Único,1
+RESINA,Accesorios,Único,1
+MEDIAS,Accesorios,Único,1
+MUÑEQUERA,Accesorios,Único,1
+PROTECTOR,Accesorios,Único,1
+GRIP,Accesorios,Único,1
